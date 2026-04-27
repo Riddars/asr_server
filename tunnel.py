@@ -9,7 +9,7 @@ async def main():
         while True:
             try:
                 async with websockets.connect(NIKITA_URL) as ws:
-                    print("✅ Подключено к Никите", flush=True)
+                    print("Подключено", flush=True)
                     async for msg in ws:
                         data = json.loads(msg)
                         req_id = data["request_id"]

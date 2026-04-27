@@ -13,14 +13,14 @@ if torch.cuda.is_available():
 device = "cuda" if torch.cuda.is_available() else "cpu"
 dtype = torch.bfloat16 if device == "cuda" else torch.float32
 
-print("📥 Загружаем процессор...", flush=True)
+print("Загружаем процессор...", flush=True)
 processor = VibeVoiceASRProcessor.from_pretrained(
     "./data/model",
     language_model_pretrained_name="Qwen/Qwen2.5-7B"
 )
 print("✅ Процессор загружен", flush=True)
 
-print("📥 Загружаем модель...", flush=True)
+print("Загружаем модель...", flush=True)
 quant_config = BitsAndBytesConfig(
     load_in_4bit=True,
     bnb_4bit_compute_dtype=dtype,

@@ -11,7 +11,7 @@ if torch.cuda.is_available():
 device = "cuda" if torch.cuda.is_available() else "cpu"
 dtype = torch.float16 if device == "cuda" else torch.float32
 
-print("📥 Загружаем Whisper...", flush=True)
+print("Загружаем Whisper...", flush=True)
 model = AutoModelForSpeechSeq2Seq.from_pretrained(
     "openai/whisper-large-v3",
     torch_dtype=dtype, low_cpu_mem_usage=True, use_safetensors=True

@@ -34,7 +34,7 @@ async def load_model(name: str):
         unload_model()
         
         device = "cuda" if torch.cuda.is_available() else "cpu"
-        print(f"📥 Загружаем {name} на {device}...", flush=True)
+        print(f"Загружаем {name} на {device}...", flush=True)
         
         if name == "vibevoice":
             from transformers import BitsAndBytesConfig
@@ -73,7 +73,7 @@ async def load_model(name: str):
 def unload_model():
     global current_model, current_processor, current_name
     if current_model is not None:
-        print(f"🗑️ Выгружаем {current_name}", flush=True)
+        print(f"Выгружаем {current_name}", flush=True)
         del current_model
         del current_processor
         current_model = None
