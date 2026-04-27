@@ -1,0 +1,18 @@
+data/
+vibevoice_model/
+models/models/
+
+# Логи и временные файлы
+*.log
+*.err
+results_*.json
+
+# Python кэш
+__pycache__/
+*.py[cod]
+
+audio_files/
+
+# Виртуальные окружения (если есть)
+venv/
+.env
